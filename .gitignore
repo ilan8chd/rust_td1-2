@@ -1,18 +1,11 @@
-# Rust
 target/
-Cargo.lock  
-
-# Environment
+Cargo.lock
 .env
-
-# IDE
-.vscode/
-.idea/
-*.swp
-
-# OS
+.env.local
+*.rs.bk
 .DS_Store
-Thumbs.db
-
-# Temporary
-flycheck*
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
